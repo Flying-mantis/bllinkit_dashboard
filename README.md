@@ -42,3 +42,5 @@ Medium-sized outlets perform better in overall sales.
 Supermarket Type 1 shows strong performance with $0.79M total sales.
 
 Regular items slightly outperform low-fat items in sales averages.
+
+Screen Shot Blinkit_Sales_Dashboard ( https://github.com/Flying-mantis/bllinkit_dashboard/blob/main/Blinkit_Sales_Dashboard.png )
